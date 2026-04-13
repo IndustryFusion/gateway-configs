@@ -1,0 +1,72 @@
+fusionmqttdataservice:
+          specification:
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,total_act_power
+              parameter:
+                - https://industry-fusion.org/base/v0.1/power_consumption
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,total_current
+              parameter:
+                - https://industry-fusion.org/base/v0.1/total_current
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,a_current
+              parameter:
+                - https://industry-fusion.org/base/v0.1/current_strength_l1
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,b_current
+              parameter:
+                - https://industry-fusion.org/base/v0.1/current_strength_l2
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,c_current
+              parameter:
+                - https://industry-fusion.org/base/v0.1/current_strength_l3
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,a_voltage
+              parameter:
+                - https://industry-fusion.org/base/v0.1/volatge_l1
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,b_voltage
+              parameter:
+                - https://industry-fusion.org/base/v0.1/volatge_l2
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,c_voltage
+              parameter:
+                - https://industry-fusion.org/base/v0.1/volatge_l3
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,a_act_power
+              parameter:
+                - https://industry-fusion.org/base/v0.1/power_consumption_l1
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,b_act_power
+              parameter:
+                - https://industry-fusion.org/base/v0.1/power_consumption_l2
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,em:0,c_act_power
+              parameter:
+                - https://industry-fusion.org/base/v0.1/power_consumption_l3
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,emdata:0,a_total_act_energy
+              parameter:
+                - https://industry-fusion.org/base/v0.1/energy_consumption_l1
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,emdata:0,b_total_act_energy
+              parameter:
+                - https://industry-fusion.org/base/v0.1/energy_consumption_l2
+            - topic: shellypro3em-34987a466638/events/rpc
+              key:
+                - params,emdata:0,c_total_act_energy
+              parameter:
+                - https://industry-fusion.org/base/v0.1/energy_consumption_l3
